@@ -1,0 +1,58 @@
+/* whoami page styling - terminal/hacker aesthetic */
+
+.whoami-page {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.whoami-page pre {
+  font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', monospace;
+  font-size: 0.9rem;
+  line-height: 1.2;
+  text-align: center;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+}
+
+.whoami-page h2 {
+  font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', monospace;
+  color: var(--text-accent);
+  margin-top: 1.5rem;
+}
+
+.whoami-page p {
+  line-height: 1.8;
+  margin: 1.2rem 0;
+}
+
+.whoami-page hr {
+  border: none;
+  border-top: 1px solid var(--background-modifier-border);
+  margin: 2rem 0;
+}
+
+.whoami-page a {
+  color: var(--text-accent);
+  text-decoration: none;
+}
+
+.whoami-page a:hover {
+  text-decoration: underline;
+}
+
+.whoami-page center {
+  margin-top: 2rem;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+/* Publish-specific dark theme overrides */
+.published-container {
+  --background-primary: #1e1e1e;
+  --background-secondary: #252525;
+  --text-normal: #dcddde;
+  --text-muted: #999;
+  --text-accent: #7f6df2;
+}
