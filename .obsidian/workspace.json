@@ -4,17 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "b6bc89166ec54443",
+        "id": "71c8cb756dd865b4",
         "type": "tabs",
         "children": [
           {
-            "id": "09b442cf053e4ec0",
+            "id": "8e686d6eaf098d88",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "image",
+              "state": {
+                "file": "Screenshot 2026-02-04 at 10.46.36 AM.png"
+              },
+              "icon": "lucide-image",
+              "title": "Screenshot 2026-02-04 at 10.46.36 AM"
             }
           }
         ]
@@ -177,10 +179,15 @@
       "publish:Publish changes...": false
     }
   },
-  "active": "09b442cf053e4ec0",
+  "active": "e05e0b5130459c92",
   "lastOpenFiles": [
-    "Exploit Development/Windows/CVE.md",
     "Exploit Development/Windows/CVE-2025-59230.md",
+    "Exploit Development/TestArticle.md",
+    "Screenshot 2026-02-04 at 10.50.30 AM.png",
+    "Screenshot 2026-02-04 at 10.47.53 AM.png",
+    "Screenshot 2026-02-04 at 10.46.36 AM.png",
+    "Pasted image 20260204104602.png",
+    "Exploit Development/Windows/CVE.md",
     "Exploit Development/Windows/CVE-2025-59230",
     "Exploit Development/Windows",
     "Exploit Development/index.md",
